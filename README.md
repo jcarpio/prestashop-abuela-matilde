@@ -589,8 +589,8 @@ SOFTWARE.
 ## 👤 Autor
 
 **Tu Nombre**
-- GitHub: [@tuusuario](https://github.com/tuusuario)
-- Email: tuemail@example.com
+- GitHub: [@jcarpio](https://github.com/jcarpio)
+- Email: jose@enkire.com
 
 ---
 
@@ -632,9 +632,9 @@ Si este proyecto te ha ayudado, considera:
 
 ¿Necesitas ayuda?
 
-1. **Issues**: [Reportar un problema](https://github.com/tuusuario/prestashop-shipping-config/issues)
-2. **Discussions**: [Hacer una pregunta](https://github.com/tuusuario/prestashop-shipping-config/discussions)
-3. **Email**: tuemail@example.com
+1. **Issues**: [Reportar un problema](https://github.com/jcarpio/prestashop-shipping-config/issues)
+2. **Discussions**: [Hacer una pregunta](https://github.com/jcarpio/prestashop-shipping-config/discussions)
+3. **Email**: jose@enkire.com
 
 ---
 
